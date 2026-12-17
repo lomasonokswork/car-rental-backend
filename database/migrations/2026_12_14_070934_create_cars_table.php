@@ -18,9 +18,9 @@ return new class extends Migration
             $table->string('model');
             $table->unsignedSmallInteger('year');
             $table->unsignedTinyInteger('seats');
-            $table->enum('transmission', ['manual', 'automatic']);
+            $table->string('transmission');
             $table->string('fuel');
-            $table->decimal('price_per_day', 10, 2);
+            $table->decimal('price_per_day', 8, 2);
             $table->string('image_path')->nullable();
             $table->boolean('is_available')->default(true);
             $table->text('description')->nullable();
